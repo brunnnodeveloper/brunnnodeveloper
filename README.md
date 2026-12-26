@@ -1,5 +1,3 @@
-**[brunnojob.tech](https://brunnojob.tech/)**
-
 [![Brunno Silveira • Senior Full-Stack Developer • Rio de Janeiro](orbit.svg)](https://brunnojob.tech/)
 
 ## About me
@@ -9,6 +7,8 @@ I’m a senior full-stack developer based in Rio de Janeiro. I work with multina
 Industrial automation taught me to think about the person who’ll be running the system. I log what happened, test how the software handles failures, and write instructions operators can use when something goes wrong.
 
 **Portuguese** · Native　 **English** · Cambridge C2
+
+**[brunnojob.tech](https://brunnojob.tech/)**
 
 <details>
 <summary><b>How I test a system</b></summary>
