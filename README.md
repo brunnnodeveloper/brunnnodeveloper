@@ -1,4 +1,4 @@
-**[brunnojob.tech ↗](https://brunnojob.tech/)**
+**[brunnojob.tech](https://brunnojob.tech/)**
 
 [![Brunno Silveira • Senior Full-Stack Developer • Rio de Janeiro](orbit.svg)](https://brunnojob.tech/)
 
